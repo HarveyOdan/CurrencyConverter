@@ -1,0 +1,17 @@
+C:\Users\harve\source\repos\CurrencyConverter\Application\bin\Debug\net9.0\CurrencyConverter.Application.deps.json
+C:\Users\harve\source\repos\CurrencyConverter\Application\bin\Debug\net9.0\CurrencyConverter.Application.dll
+C:\Users\harve\source\repos\CurrencyConverter\Application\bin\Debug\net9.0\CurrencyConverter.Application.pdb
+C:\Users\harve\source\repos\CurrencyConverter\Application\bin\Debug\net9.0\CurrencyConverter.Core.dll
+C:\Users\harve\source\repos\CurrencyConverter\Application\bin\Debug\net9.0\CurrencyConverter.Core.pdb
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\CurrencyConverter.Application.csproj.AssemblyReference.cache
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\CurrencyConverter.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\CurrencyConverter.Application.AssemblyInfoInputs.cache
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\CurrencyConverter.Application.AssemblyInfo.cs
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\CurrencyConverter.Application.csproj.CoreCompileInputs.cache
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\Currency.FC9E407D.Up2Date
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\CurrencyConverter.Application.dll
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\refint\CurrencyConverter.Application.dll
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\CurrencyConverter.Application.pdb
+C:\Users\harve\source\repos\CurrencyConverter\Application\obj\Debug\net9.0\ref\CurrencyConverter.Application.dll
+C:\Users\harve\source\repos\CurrencyConverter\Application\bin\Debug\net9.0\CurrencyConverter.Infrastructure.dll
+C:\Users\harve\source\repos\CurrencyConverter\Application\bin\Debug\net9.0\CurrencyConverter.Infrastructure.pdb

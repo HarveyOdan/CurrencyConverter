@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "CurrencyConverter.API.Controllers.CurrencyController",
+    "Method": "Convert",
+    "RelativePath": "api/convert",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "CurrencyConverter.Application.DTOs.ConvertCurrencyDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CurrencyConverter.API.Controllers.CurrencyController",
+    "Method": "Logs",
+    "RelativePath": "api/logs",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

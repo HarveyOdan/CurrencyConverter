@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\infrastructure\\apiclients\\exchangerate\\iexchangerateclientapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|solutionrelative:infrastructure\\apiclients\\exchangerate\\iexchangerateclientapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B5C8C1-B700-4227-B444-B13C18DE7C5A}|CurrencyConverter.Tests\\CurrencyConverter.Tests.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\currencyconverter.tests\\mappingprofiletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B5C8C1-B700-4227-B444-B13C18DE7C5A}|CurrencyConverter.Tests\\CurrencyConverter.Tests.csproj|solutionrelative:currencyconverter.tests\\mappingprofiletests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6B5C8C1-B700-4227-B444-B13C18DE7C5A}|CurrencyConverter.Tests\\CurrencyConverter.Tests.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\currencyconverter.tests\\currencyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6B5C8C1-B700-4227-B444-B13C18DE7C5A}|CurrencyConverter.Tests\\CurrencyConverter.Tests.csproj|solutionrelative:currencyconverter.tests\\currencyservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\currencyconverter\\profiles\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|solutionrelative:currencyconverter\\profiles\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\currencyconverter\\controllers\\currencycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|solutionrelative:currencyconverter\\controllers\\currencycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\core\\entities\\currencyexchangerateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|solutionrelative:core\\entities\\currencyexchangerateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\application\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|solutionrelative:application\\services\\currencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\core\\entities\\conversionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|solutionrelative:core\\entities\\conversionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\infrastructure\\apiclients\\exchangerate\\models\\exchangerateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|solutionrelative:infrastructure\\apiclients\\exchangerate\\models\\exchangerateresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\application\\currencyconverter\\currencyconverterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|solutionrelative:application\\currencyconverter\\currencyconverterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\core\\interfaces\\icurrencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|solutionrelative:core\\interfaces\\icurrencyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\infrastructure\\data\\currencycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|solutionrelative:infrastructure\\data\\currencycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\currencyconverter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|solutionrelative:currencyconverter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\application\\interface\\icurrencyconverterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|solutionrelative:application\\interface\\icurrencyconverterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\application\\dtos\\convertcurrencydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|solutionrelative:application\\dtos\\convertcurrencydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\currencyconverter\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E46E5CB6-A053-44A7-9C4F-0DEFD95A25A8}|CurrencyConverter\\CurrencyConverter.API.csproj|solutionrelative:currencyconverter\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\infrastructure\\currencyconverter.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|solutionrelative:infrastructure\\currencyconverter.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\core\\interfaces\\iconversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|solutionrelative:core\\interfaces\\iconversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\application\\dtos\\conversionresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C063BC4-EB23-489E-9BDF-C051D0A060C5}|Application\\CurrencyConverter.Application.csproj|solutionrelative:application\\dtos\\conversionresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\core\\interfaces\\iconversionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|solutionrelative:core\\interfaces\\iconversionresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\core\\interfaces\\iconversionrequestqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|solutionrelative:core\\interfaces\\iconversionrequestqueryparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\infrastructure\\repositories\\conversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\conversionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\infrastructure\\dbconfigs\\currencyvalueconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F55F360-4FDD-4F80-B9F0-27ADB843C6B1}|Infrastructure\\CurrencyConverter.Infrastructure.csproj|solutionrelative:infrastructure\\dbconfigs\\currencyvalueconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|c:\\users\\harve\\source\\repos\\currencyconverter\\core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD8A25FB-ABDA-48B7-B802-518D04C04E07}|Core\\CurrencyConverter.Core.csproj|solutionrelative:core\\entities\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 125,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CurrencyServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter.Tests\\CurrencyServiceTests.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter.Tests\\CurrencyServiceTests.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter.Tests\\CurrencyServiceTests.cs",
+              "RelativeToolTip": "CurrencyConverter.Tests\\CurrencyServiceTests.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:20:49.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfileTests.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter.Tests\\MappingProfileTests.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter.Tests\\MappingProfileTests.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter.Tests\\MappingProfileTests.cs",
+              "RelativeToolTip": "CurrencyConverter.Tests\\MappingProfileTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T15:21:47.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IExchangeRateClientApi.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\ApiClients\\ExchangeRate\\IExchangeRateClientApi.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ApiClients\\ExchangeRate\\IExchangeRateClientApi.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\ApiClients\\ExchangeRate\\IExchangeRateClientApi.cs",
+              "RelativeToolTip": "Infrastructure\\ApiClients\\ExchangeRate\\IExchangeRateClientApi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:20:18.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\Profiles\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Profiles\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\Profiles\\MappingProfile.cs",
+              "RelativeToolTip": "CurrencyConverter\\Profiles\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:23:54.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExchangeRateResponse.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\ApiClients\\ExchangeRate\\Models\\ExchangeRateResponse.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ApiClients\\ExchangeRate\\Models\\ExchangeRateResponse.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\ApiClients\\ExchangeRate\\Models\\ExchangeRateResponse.cs",
+              "RelativeToolTip": "Infrastructure\\ApiClients\\ExchangeRate\\Models\\ExchangeRateResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:37:30.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CurrencyExchangeRateResponse.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Entities\\CurrencyExchangeRateResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\CurrencyExchangeRateResponse.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Entities\\CurrencyExchangeRateResponse.cs",
+              "RelativeToolTip": "Core\\Entities\\CurrencyExchangeRateResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T06:19:18.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConversionRequest.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Entities\\ConversionRequest.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\ConversionRequest.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Entities\\ConversionRequest.cs",
+              "RelativeToolTip": "Core\\Entities\\ConversionRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:36:55.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ICurrencyService.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\ICurrencyService.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\ICurrencyService.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\ICurrencyService.cs",
+              "RelativeToolTip": "Core\\Interfaces\\ICurrencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:45:53.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CurrencyContext.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\Data\\CurrencyContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\CurrencyContext.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\Data\\CurrencyContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\CurrencyContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:52:26.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CurrencyController.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\Controllers\\CurrencyController.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Controllers\\CurrencyController.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\Controllers\\CurrencyController.cs",
+              "RelativeToolTip": "CurrencyConverter\\Controllers\\CurrencyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T09:24:31.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CurrencyService.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\Services\\CurrencyService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\CurrencyService.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\Services\\CurrencyService.cs",
+              "RelativeToolTip": "Application\\Services\\CurrencyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:12:46.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CurrencyConverterService.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\CurrencyConverter\\CurrencyConverterService.cs",
+              "RelativeDocumentMoniker": "Application\\CurrencyConverter\\CurrencyConverterService.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\CurrencyConverter\\CurrencyConverterService.cs",
+              "RelativeToolTip": "Application\\CurrencyConverter\\CurrencyConverterService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAEwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:42:23.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CurrencyConverter\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\appsettings.Development.json",
+              "RelativeToolTip": "CurrencyConverter\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T14:48:13.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICurrencyConverterService.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\Interface\\ICurrencyConverterService.cs",
+              "RelativeDocumentMoniker": "Application\\Interface\\ICurrencyConverterService.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\Interface\\ICurrencyConverterService.cs",
+              "RelativeToolTip": "Application\\Interface\\ICurrencyConverterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:39:46.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\Program.cs",
+              "RelativeDocumentMoniker": "CurrencyConverter\\Program.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\CurrencyConverter\\Program.cs",
+              "RelativeToolTip": "CurrencyConverter\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIBJwCAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:25:11.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ConvertCurrencyDto.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\DTOs\\ConvertCurrencyDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ConvertCurrencyDto.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\DTOs\\ConvertCurrencyDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\ConvertCurrencyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:21:44.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IConversionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\IConversionRepository.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\IConversionRepository.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\IConversionRepository.cs",
+              "RelativeToolTip": "Core\\Interfaces\\IConversionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:45:42.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CurrencyConverter.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\CurrencyConverter.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\CurrencyConverter.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\CurrencyConverter.Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\CurrencyConverter.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T10:25:22.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ConversionResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\DTOs\\ConversionResultDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\ConversionResultDto.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Application\\DTOs\\ConversionResultDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\ConversionResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:22:35.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IConversionResponse.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\IConversionResponse.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\IConversionResponse.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\IConversionResponse.cs",
+              "RelativeToolTip": "Core\\Interfaces\\IConversionResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:54:26.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IConversionRequestQueryParams.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\IConversionRequestQueryParams.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\IConversionRequestQueryParams.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Interfaces\\IConversionRequestQueryParams.cs",
+              "RelativeToolTip": "Core\\Interfaces\\IConversionRequestQueryParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T06:10:50.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ConversionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\Repositories\\ConversionRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ConversionRepository.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\Repositories\\ConversionRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ConversionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T14:13:26.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CurrencyValueConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\DBConfigs\\CurrencyValueConfiguration.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\DBConfigs\\CurrencyValueConfiguration.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Infrastructure\\DBConfigs\\CurrencyValueConfiguration.cs",
+              "RelativeToolTip": "Infrastructure\\DBConfigs\\CurrencyValueConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:55:03.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Entities\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\harve\\source\\repos\\CurrencyConverter\\Core\\Entities\\BaseEntity.cs",
+              "RelativeToolTip": "Core\\Entities\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:25:43.487Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
